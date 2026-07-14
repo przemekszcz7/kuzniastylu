@@ -1,0 +1,6 @@
+{
+  "name": "Klubowa Kuźnia Stylu",
+  "description": "Ekskluzywna biżuteria klubowa tworzona na indywidualne zamówienie we Wrocławiu. Ręcznie wykonywane złote i srebrne łańcuszki klubowe o najwyższej jakości.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
