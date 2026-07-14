@@ -1,6 +1,6 @@
 import { motion } from "motion/react";
-import { HERO_CONTENT, COMPANY_INFO } from "../data";
-import { ArrowRight, MessageSquare, ShieldCheck } from "lucide-react";
+import { HERO_CONTENT } from "../data";
+import { MessageSquare, ShieldCheck } from "lucide-react";
 
 export default function Hero() {
   const scrollToSection = (id: string) => {
@@ -80,16 +80,8 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 1.2 }}
-          className="mt-10 flex flex-col sm:flex-row gap-4 w-full sm:w-auto px-4"
+          className="mt-10 flex flex-col sm:flex-row gap-4 justify-center w-full sm:w-auto px-4"
         >
-          <button
-            onClick={() => scrollToSection("#kalkulator")}
-            className="group relative px-8 py-4 bg-gradient-to-r from-amber-500 via-yellow-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-black font-sans font-bold text-sm uppercase tracking-widest rounded-none transition-all duration-300 shadow-[0_0_20px_rgba(212,175,55,0.4)] hover:shadow-[0_0_35px_rgba(212,175,55,0.65)] transform hover:-translate-y-0.5 active:translate-y-0 flex items-center justify-center space-x-2 cursor-pointer"
-          >
-            <span>Zaprojektuj łańcuszek</span>
-            <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-          </button>
-
           <button
             onClick={() => scrollToSection("#kontakt")}
             className="group px-8 py-4 bg-transparent hover:bg-white/5 text-white font-sans font-semibold text-sm uppercase tracking-widest border border-white/20 hover:border-gold-premium transition-all duration-300 flex items-center justify-center space-x-2 cursor-pointer"
